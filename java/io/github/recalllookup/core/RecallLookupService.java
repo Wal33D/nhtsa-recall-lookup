@@ -22,7 +22,6 @@ import java.util.Map;
  * - Support for VIN-based and make/model/year lookups
  * - Asynchronous and synchronous methods
  *
- * @author Wal33D
  */
 public class RecallLookupService {
 

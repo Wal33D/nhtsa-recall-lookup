@@ -38,7 +38,6 @@ import java.util.concurrent.Executors;
  * });
  * </pre>
  *
- * @author Wal33D
  */
 public class RecallLookupAndroid {
 

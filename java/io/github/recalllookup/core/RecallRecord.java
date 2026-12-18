@@ -7,7 +7,6 @@ import java.util.Map;
  * NHTSA recall campaign record
  * Contains detailed information about a vehicle safety recall
  *
- * @author Wal33D
  */
 public class RecallRecord {
 

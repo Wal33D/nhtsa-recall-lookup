@@ -6,7 +6,6 @@ import java.util.List;
 /**
  * NHTSA Recall API response wrapper
  *
- * @author Wal33D
  */
 public class RecallResponse {
 
